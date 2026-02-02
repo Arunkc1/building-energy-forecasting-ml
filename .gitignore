@@ -1,0 +1,9 @@
+# Ignore trained models and large outputs
+outputs/*.joblib
+outputs/*.pkl
+
+# Ignore notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python cache
+__pycache__/
